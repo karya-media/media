@@ -1,1 +1,2 @@
 sumber_file=https://karya-media.github.io/tv/all.m3u
+tvfree=https://bit.ly/Kokotviniboss
