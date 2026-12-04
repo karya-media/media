@@ -9,17 +9,17 @@ https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 17.00 | Lion City Sailors vs Wofoo Tai Po
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=91b9592c819246c68b3b08a1fe08ba22:fa0d80dfd865b34077bae44cd4a0c5e6
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 15.30 | Bali United vs PSM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 17.00 | Machida Zelvia vs Tampines Rovers
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d418f733ed224f9bb9c2b1589db22a20:6ed6fe26daa4b926810869ff60254ebb
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 15.30 | _ PERSIK KEDIRI vs ADHYAKSA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 17.00 | Incheon Jumbos vs Suwon Vixtorm
-https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 17.00 | GS Caltex Seoul KIXX
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 15.30 | _ BALI UNITED vs PSM MAKASSAR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI" group-logo="https://i.imgur.com/vzXPJsq.png", 19.00 | BHAYANGKARA VS PERSIJA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
@@ -29,39 +29,48 @@ https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 19.00 | _ SEMEN PADANG vs PSPS RIAU
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 19.00 | _ DEWA UNITED vs MADURA UNITED
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 19.15 | _ PHNOM PENH vs GANGWON
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 19.15 | _ KITCHEE vs KUCHING CITY
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 19.00 | _ BHAYANGKARA FC vs PERSIJA JAKARTA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="PIALA DUNIA U17" group-title="LIVE EVENT HARI INI", 20.00 | MALI VS VENEZUELA
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 20.00 | _ ITALY U17 vs BELGIUM U17
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 20.00 | _ KELANTAN vs NEGERI SEMBILAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 20.00 | _ MALI U17vs VENEZUELA U17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="PIALA DUNIA U17" group-title="LIVE EVENT HARI INI", 21.00 | YUNANI VS SENEGAL
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 21.00 | _ CROATIA U17 vs ARGENTINA U17
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 21.00 | _ GREECE U17 vs SENEGAL U17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="PIALA DUNIA U17" group-title="LIVE EVENT HARI INI", 22.00 | SERBIA VS PRANCIS
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 22.00 | _ BRASIL U17 vs MAROCCO U17
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 22.00 | _ SERBIA U17 vs FRANCE U17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="LIVE EVENT HARI INI", 22.15 | AL-AHLI VS AL-FAISALY
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 22.15 | Al-Ahli vs Al Faisaly
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="PIALA DUNIA U17" group-title="LIVE EVENT HARI INI", 23.00 | JEPANG VS KOLOMBIA
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 23.00 | _ JAPAN U17 vs COLOMBIA 17
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/worldcup-u17.jpeg" tvg-id="LIVE" group-title="LIVE EVENT HARI INI", 23.00 | _ SPAIN U17 vs IRELAND U17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -69,9 +78,13 @@ https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="SUPER LIG TURKI" group-title="LIVE EVENT HARI INI", 🔴END GALATASARAY VS RIZESPOR
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 🔴END ATLÉTICO PASO VS SEVILLA
-#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="LIVE EVENT HARI INI", 🔴END AL-NASSR VS AL-QUADISIYA
+https://kokotv.my.id/Videointro.php
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 🔴END AL NASSR VS AL QUADISIYA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://kokotv.my.id/Videointro.php
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LIGA CHAMPIONS CAF AFRIKA" group-title="LIVE EVENT HARI INI", 🔴END MC ALGER VS ZAMALEK
 https://kokotv.my.id/Videointro.php
@@ -79,24 +92,29 @@ https://kokotv.my.id/Videointro.php
 https://kokotv.my.id/Videointro.php
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="BUNDESLIGA" group-title="LIVE EVENT HARI INI", 🔴END BAYERN MUNCHEN VS PADERBON
 https://kokotv.my.id/Videointro.php
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 🔴END BAYERN MÜNCHEN VS PADERBORN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://kokotv.my.id/Videointro.php
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LIGUE 1" group-title="LIVE EVENT HARI INI", 🔴END TOULOUSE VS PSG
 https://kokotv.my.id/Videointro.php
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="SERIE A ITALIA" group-title="LIVE EVENT HARI INI", 🔴END BOLOGNA VS ROMA
 https://kokotv.my.id/Videointro.php
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" tvg-id="LAL-LALIGA" group-title="LIVE EVENT HARI INI", 🔴END DEPORTIVO ALAVES VS ESPANYOL
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 🔴END TOTTENHAM HOTSPUR VS FULHAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 🔴END DEPORTIVO ALAVÉS VS ESPANYOL
+#EXTVLCOPT:http-referrer=https://pulse1.sanseny001.shop/000/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 🔴END JUVENTUS VS SASSUOLO
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 🔴END SHEFFIELD UNITED VS WEST HAM UNITED
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://kokotv.my.id/Videointro.php
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="LIVE EVENT HARI INI", 🔴END REAL JAÉN VS VALENCIA
-#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://kokotv.my.id/Videointro.php
 #EXTINF:-1 group-title="LIVE EVENT 2" tvg-logo="https://kokotv.my.id/Foto/ileague.jpeg",16.00 PSBS BIAK VS KENDAL TORNADO FC (MEMBERSHIP 💱) KOKOTV
 https://kokotv.my.id/Videointro2.php
